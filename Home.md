@@ -1,3 +1,4 @@
+This is the chassis I'm starting with.
 <img title=" DIY Smart RC Robot Car Self-balancing Car APP Control Compitable With Arduino" alt="" class="swiper-lazy swiper-lazy-loaded" src="https://img.staticbg.com/thumb/large/oaupload/banggood/images/FD/41/b2b40ecb-4d1a-46e1-8bbf-5d68e0ad5179.jpg.webp">
 Description:
 * Product: Self-balancing RC Robot Car
@@ -14,18 +15,9 @@ Description:
 * No-load Speed: 330rpm
 * Reduction Ratio: 1:30
 * Output Shaft: 6mm
- 
-Features:
-* - DIY design, free to assemble.
-* - STEAM educational kit, Helps to develop logic thinking and operating abilities.
-* - With suspension system, can move in rough groud.
-* - Support bluetooth APP control
- 
-Package:
-* 1* Robot Car
-* 1* Battery
-* 1* Charger
-* 1* USB Wire
-* 1* bluetooth Module
+
 
 <img src="https://img.staticbg.com/images/oaupload/banggood/images/6F/9C/a6dd138c-95de-488b-9e02-5d2c7128b22e.jpg" alt=" DIY Smart RC Robot Car Self-balancing Car APP Control Compitable With Arduino" title=" DIY Smart RC Robot Car Self-balancing Car APP Control Compitable With Arduino">
+
+I am removing the Arduino Clone and adding the Sparkfun Auto pHAT and Raspberry Pi to it.
+This is the Hookup Guide from Sparkfun.  https://learn.sparkfun.com/tutorials/sparkfun-auto-phat-hookup-guide
