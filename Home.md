@@ -1,4 +1,4 @@
-This is the chassis I'm starting with.
+This is the chassis I'm starting with.  The gear motors have encoders.
 <img title=" DIY Smart RC Robot Car Self-balancing Car APP Control Compitable With Arduino" alt="" class="swiper-lazy swiper-lazy-loaded" src="https://img.staticbg.com/thumb/large/oaupload/banggood/images/FD/41/b2b40ecb-4d1a-46e1-8bbf-5d68e0ad5179.jpg.webp">
 Description:
 * Product: Self-balancing RC Robot Car
@@ -19,5 +19,5 @@ Description:
 
 <img src="https://img.staticbg.com/images/oaupload/banggood/images/6F/9C/a6dd138c-95de-488b-9e02-5d2c7128b22e.jpg" alt=" DIY Smart RC Robot Car Self-balancing Car APP Control Compitable With Arduino" title=" DIY Smart RC Robot Car Self-balancing Car APP Control Compitable With Arduino">
 
-I am removing the Arduino Clone and adding the [Sparkfun Auto pHAT](https://www.sparkfun.com/products/16328) and Raspberry Pi to it.
+I am removing the Arduino Clone and adding the [Sparkfun Auto pHAT](https://www.sparkfun.com/products/16328) and Raspberry Pi to it.  
 This is the Hookup Guide from Sparkfun.  https://learn.sparkfun.com/tutorials/sparkfun-auto-phat-hookup-guide
