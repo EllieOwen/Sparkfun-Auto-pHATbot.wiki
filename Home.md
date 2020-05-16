@@ -19,7 +19,7 @@ Description:
 
 <img src="https://img.staticbg.com/images/oaupload/banggood/images/6F/9C/a6dd138c-95de-488b-9e02-5d2c7128b22e.jpg" alt=" DIY Smart RC Robot Car Self-balancing Car APP Control Compitable With Arduino" title=" DIY Smart RC Robot Car Self-balancing Car APP Control Compitable With Arduino">
 
-This robot balances on its own but the instructions were all in Chinese and I never found any instructions in English.  It also did not utilize the encoders on the gearmotors.  So I guess I'll need to figure out how to program this myself.
+This robot balances on its own but the instructions were all in Chinese and I never found any in English.  It also did not utilize the encoders on the gearmotors.  So I'll need to figure out how to program this myself and should use something more powerful than the Arduino.
 
 My current plan is to remove the Arduino Clone and adding the [Sparkfun Auto pHAT](https://www.sparkfun.com/products/16328) and Raspberry Pi to it.
 ![Sparkfun Auto pHAT](https://cdn.sparkfun.com//assets/parts/1/5/0/3/5/16328-SparkFun_Auto_pHAT_for_Raspberry_Pi-01b.jpg)  
