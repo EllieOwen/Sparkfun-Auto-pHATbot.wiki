@@ -8,6 +8,7 @@ Some things that we could learn include:
 * [Sparkfun Auto pHAT](https://learn.sparkfun.com/tutorials/sparkfun-auto-phat-hookup-guide)
 * [Jetson Nano](https://developer.nvidia.com/embedded/jetson-nano-developer-kit)
 * [Git Hub](https://github.com/)
+* [Robot Operating System (ROS)](https://www.ros.org/)
 * [Simultaneous localization and mapping (SLAM)](https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping)
 
 
