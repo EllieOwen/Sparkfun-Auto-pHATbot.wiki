@@ -26,3 +26,5 @@ My current plan is to remove the Arduino Clone and adding the [Sparkfun Auto pHA
 This is the Hookup Guide from Sparkfun.  https://learn.sparkfun.com/tutorials/sparkfun-auto-phat-hookup-guide
 
 I can initially use a Raspberry Pi to control the robot but I also have a Jetson Nano that could add more computing power for AI and Machine Vision experiments.
+
+This robot will have a lot of similarities with NVIDIA's [Jetbot](https://github.com/NVIDIA-AI-IOT/jetbot/wiki).
