@@ -1,6 +1,6 @@
 If anyone is quarantined at home and wants to play around with this stuff leave me a message and maybe we can swap hardware or code.  I'm still working 70 hrs/week and find more time to buy this stuff than to put a project together.  
 
-Some things that you could learn include:
+Some things that we could learn include:
 
 * [Python](https://www.python.org/)
 * [Jupyter Notebook](https://jupyter.org/)
