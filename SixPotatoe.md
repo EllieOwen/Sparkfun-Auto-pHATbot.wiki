@@ -1,0 +1,1 @@
+[SixPotatoe instructable](https://www.instructables.com/id/Build-a-High-Performance-Inverted-Pendulum-Robot/)
