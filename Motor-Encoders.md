@@ -1,1 +1,3 @@
 The Bangoods Robot has rotary encoders on the motors.  They are powered with 5 volts but the output is only 3.3 volts.  I only connected the two outputs from each encoder to the Auto PHAT and not the power and ground.  Using the [Qwiic_Dual_Encoder_Reader_Py](https://qwiic-dual-encoder-reader-py.readthedocs.io/en/latest/) I was getting a reading using the [example code](https://qwiic-dual-encoder-reader-py.readthedocs.io/en/latest/#example-use).
+
+One problem I encountered was that I had set up a power button on the Raspberry Pi that using gpio pin 5.  I had to change this to another pin since the I2C communications used that pin.
