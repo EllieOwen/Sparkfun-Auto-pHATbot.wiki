@@ -1,4 +1,4 @@
-The Bangood robot came with a Bluetooth module.  I may try to use that later but since the RPi has built in wifi and bluetooth I can probably use that instead.  I could take a look at the NVIDIA Jetbot code for controlling the robot using Jupiter Notebook.
+The Bangood robot came with a Bluetooth module.  I may try to use that later but since the RPi has built in wifi and bluetooth I can probably use that instead.  I could take a look at the NVIDIA Jetbot code for controlling the robot using [Jupyter Notebooks](https://github.com/NVIDIA-AI-IOT/jetbot/blob/master/notebooks/basic_motion/basic_motion.ipynb).
 
 I am also getting a 6 channel RC radio setup.
 
